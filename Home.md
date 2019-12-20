@@ -5,7 +5,7 @@ in this page describe the Activity 2 in module 2 pre-training models. in this mo
 * Determining Car Type & Color
 the first thing we can need for this exercise is building one function that is able to measure the dimensions of an image. 
 ## one Function for the images
- We go to work in Python.  In python, we have one library for manipulations the imagen **PIL** whit the function but for optimizing  we generate the function begin 0  
+ We go to work in Python.  In python, we have one library for manipulations the imagen **PIL** whit the function but for optimizing  we let's generate the function from 0 
 
 ``
 python
