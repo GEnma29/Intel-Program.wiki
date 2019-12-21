@@ -13,3 +13,5 @@ the first thing we can need for this exercise is building one function that is a
 python
 Dimangen = imagen.size # H / W  (800/600)
 ``
+Hi @Brenda.Udacity/ @Grace.Udacity. I can make one guide in GitHub for exercise modules? I like to capture the code and
+how to attack the exercises  
